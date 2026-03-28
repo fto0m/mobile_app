@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#6CA4AB"
+    tools:context=".MainActivity"
+    tools:layout_editor_absoluteX="0dp"
+    tools:layout_editor_absoluteY="7dp">
+
+    <EditText
+        android:id="@+id/edtName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="87dp"
+        android:layout_marginTop="43dp"
+        android:layout_marginBottom="7dp"
+        android:ems="10"
+        android:hint="@string/enter_name"
+        android:inputType="text"
+        app:layout_constraintBottom_toTopOf="@+id/edtEmail"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="MissingConstraints" />
+
+    <Button
+        android:id="@+id/btnShow"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="36dp"
+        android:layout_marginBottom="38dp"
+        android:text="@string/show_name"
+        app:layout_constraintBottom_toTopOf="@+id/txtResult"
+        app:layout_constraintStart_toStartOf="@+id/swEducation"
+        app:layout_constraintTop_toBottomOf="@+id/swEducation" />
+
+    <Spinner
+        android:id="@+id/spnPL"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="49dp"
+        android:layout_marginEnd="49dp"
+        android:layout_marginBottom="10dp"
+        android:entries="@array/arrPL"
+        app:layout_constraintBottom_toTopOf="@+id/chkJava"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/spnCity" />
+
+    <TextView
+        android:id="@+id/txtResult"
+        android:layout_width="366dp"
+        android:layout_height="119dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginEnd="32dp"
+        android:layout_marginBottom="31dp"
+        android:textSize="14sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnShow" />
+
+    <EditText
+        android:id="@+id/edtEmail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="5dp"
+        android:layout_marginBottom="41dp"
+        android:ems="10"
+        android:hint="Enter Email .."
+        android:inputType="text"
+        app:layout_constraintBottom_toTopOf="@+id/spnCity"
+        app:layout_constraintEnd_toEndOf="@+id/edtName"
+        app:layout_constraintTop_toBottomOf="@+id/edtName" />
+
+    <Spinner
+        android:id="@+id/spnCity"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="44dp"
+        android:layout_marginEnd="44dp"
+        android:layout_marginBottom="11dp"
+        android:entries="@array/arrCity"
+        app:layout_constraintBottom_toTopOf="@+id/spnPL"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/edtEmail" />
+
+    <CheckBox
+        android:id="@+id/chkAndroid"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:layout_marginBottom="44dp"
+        android:text="Android"
+        app:layout_constraintBottom_toBottomOf="@+id/chkWeb"
+        app:layout_constraintStart_toStartOf="@+id/chkJava" />
+
+    <CheckBox
+        android:id="@+id/chkWeb"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="27dp"
+        android:layout_marginBottom="26dp"
+        android:text="Web"
+        app:layout_constraintBottom_toTopOf="@+id/swEducation"
+        app:layout_constraintEnd_toEndOf="@+id/chkAndroid"
+        app:layout_constraintTop_toBottomOf="@+id/chkJava" />
+
+    <CheckBox
+        android:id="@+id/chkJava"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="75dp"
+        android:layout_marginBottom="42dp"
+        android:text="Java"
+        app:layout_constraintBottom_toTopOf="@+id/chkWeb"
+        app:layout_constraintStart_toStartOf="@+id/spnPL"
+        app:layout_constraintTop_toBottomOf="@+id/spnPL" />
+
+    <Switch
+        android:id="@+id/swEducation"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="108dp"
+        android:layout_marginBottom="26dp"
+        android:text="Have Education?"
+        app:layout_constraintBottom_toTopOf="@+id/btnShow"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/chkWeb" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

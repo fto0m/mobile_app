@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="hello_world">Hello World!</string>
+    <string name="enter_name">Enter Name ..</string>
+    <string name="show_name">Show Data</string>
+    <string name="textview">TextView</string>
+    <string-array name="arrPL">
+        <item>Java</item>
+        <item>Python</item>
+        <item>C#</item>
+        <item>Dart</item>
+    </string-array>
+    <string-array name="arrCity">
+        <item>Ramallah</item>
+        <item>Nablus</item>
+        <item>Hebron</item>
+        <item>Jerusalem</item>
+        <item>Bethlehem</item>
+    </string-array>
+
+</resources>
